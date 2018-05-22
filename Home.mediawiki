@@ -76,24 +76,59 @@ Each view displays more or less data based on the typical utilization metrics ea
 
 === Compute View (default) ===
 Compute mode displays for each detected NVIDIA GPU the following 'gauges':
-
-SM: Shader-Module utilization
-FB: Frame buffer utilization
-CL: SM Clock
-PW: Power consumption
-TP: GPU temperature in Celcius
-FN: Fan speed (% of maximum) 
-
+{|class="wikitable"
+|-
+!Abbreviation 
+!Meaning
+|-
+|SM
+|Shader-Module utilization
+|-
+|FB
+|Frame buffer utilization
+|-
+|CL
+|SM Clock
+|-
+|PW
+|Power consumption
+|-
+|TP
+|GPU temperature in Celsius
+|-
+|FN
+|Fan speed (% of maximum) 
+|-
+|}
 === Graphics View ===
 The Graphics mode displays for each detected NVIDIA GPU the following 'gauges'
-
-SM: Shader-Module utilization
-FB: Frame buffer utilization
-MC: Memory controller utilization
-EN: Encoder utilization
-DE: Decoder utilization
-PW: Power consumption
-TP: GPU temperature in Celcius
+{|class="wikitable"
+|-
+!Abbreviation 
+!Meaning
+|-
+|SM
+|Shader-Module utilization
+|-
+|FB
+|Frame buffer utilization
+|-
+|MC
+|Memory controller utilization
+|-
+|EN
+|Encoder utilization
+|-
+|DE
+|Decoder utilization
+|-
+|PW
+|Power consumption
+|-
+|TP
+|GPU temperature in Celsius
+|-
+|}
 
 == What and how it measures ==
 {|class="wikitable"
