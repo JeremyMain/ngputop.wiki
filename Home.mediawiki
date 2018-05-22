@@ -5,7 +5,11 @@ For the past two years, I have been slowly improving the features of GPUProfiler
 Display that utilization of GPU resources for all NVIDIA GPUs detected in a bare-metal machine, some hypervisor hosts (XenServer, RHEL RHV, ESXi) or virtual machines* 
 (*see limitations)
 
-[[https://imgur.com/a/T6EQaVH]]
+UI Example
+[[https://i.imgur.com/j0OEmnX.png]]
+
+Inferencing on a Ubuntu vGPU VM
+[[https://i.imgur.com/EzJXoKl.jpg]]
 
 == Keyboard commands ==
 {|class="wikitable"
