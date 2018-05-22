@@ -5,7 +5,7 @@ For the past two years, I have been slowly improving the features of GPUProfiler
 Display that utilization of GPU resources for all NVIDIA GPUs detected in a bare-metal machine, some hypervisor hosts (XenServer, RHEL RHV, ESXi) or virtual machines* 
 (*see limitations)
 
-UI Example
+UI Example - Graphics view mode
 [[https://i.imgur.com/j0OEmnX.png]]
 
 Inferencing on a Ubuntu vGPU VM
@@ -80,6 +80,8 @@ ngputop currently has two view modes, "compute" and "graphics".
 Each view displays more or less data based on the typical utilization metrics each use case is interested in observing.
 
 === Compute View (default) ===
+[[https://i.imgur.com/XwapV04.png]]
+
 Compute mode displays for each detected NVIDIA GPU the following 'gauges':
 {|class="wikitable"
 |-
@@ -106,6 +108,8 @@ Compute mode displays for each detected NVIDIA GPU the following 'gauges':
 |-
 |}
 === Graphics View ===
+[[https://i.imgur.com/j0OEmnX.png]]
+
 The Graphics mode displays for each detected NVIDIA GPU the following 'gauges'
 {|class="wikitable"
 |-
